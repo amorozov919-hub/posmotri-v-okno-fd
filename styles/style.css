@@ -55,24 +55,24 @@ fieldset {
 
 .content {
   display: flex;
-  align-items: flex-end; 
-  gap: 30px; 
-  width: 1140px; 
+  align-items: flex-end;
+  gap: 30px;
+  width: 1140px;
 }
 
 .content__accent {
-  color: #545050; 
+  color: #545050;
 }
 
 .content__card-link {
-  display: block; 
+  display: block;
   color: #ffffff;
   text-decoration: none;
   cursor: pointer;
 }
 
 .content__card-link_current {
-  background-color: #545050; 
+  background-color: #545050;
 }
 
 .content__list-item {
@@ -80,7 +80,7 @@ fieldset {
 }
 
 .content__card-link:active {
-  background-color: #545050; 
+  background-color: #545050;
 }
 
 .content__card-link:hover {
@@ -115,30 +115,30 @@ fieldset {
   font-size: 18px;
   line-height: 0.9;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4; 
+  -webkit-line-clamp: 4;
   line-clamp: 4;
 }
 
 .content__details {
   display: flex;
   flex-direction: column;
-  gap: 26px; 
+  gap: 26px;
   flex-grow: 1;
 }
 
 .content__list-container {
-  position: relative; 
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 30px; 
-  height: 298px; 
+  gap: 30px;
+  height: 298px;
   overflow-y: auto;
 }
 
 .content__list {
   display: flex;
   flex-direction: column;
-  gap: 30px; 
+  gap: 30px;
 }
 
 .content__video-card {
@@ -147,8 +147,8 @@ fieldset {
 }
 
 .content__video-card-thumbnail {
-  min-width: 194px; 
-  height: 103px; 
+  min-width: 194px;
+  height: 103px;
   object-fit: cover;
   object-position: center;
 }
@@ -160,12 +160,12 @@ fieldset {
 
 .search-form {
   display: flex;
-  justify-content: space-between; 
-  align-items: flex-start; 
+  justify-content: space-between;
+  align-items: flex-start;
 }
 
 .search-form__fieldset-title {
-  margin-bottom: 5px; 
+  margin-bottom: 5px;
   font-family: 'Fira Sans Condensed', sans-serif;
   font-weight: 400;
   font-size: 18px;
@@ -183,22 +183,22 @@ fieldset {
 
 .search-form__checkbox-list {
   display: flex;
-  gap: 15px; 
+  gap: 15px;
 }
 
 .search-form__label {
   display: flex;
   align-items: center;
-  gap: 5px; 
+  gap: 5px;
   width: fit-content;
   cursor: pointer;
 }
 
 .result__video-container {
-  position: relative; 
-  width: 711px; 
-  height: 386px; 
-  margin-bottom: 16px; 
+  position: relative;
+  width: 711px;
+  height: 386px;
+  margin-bottom: 16px;
 }
 
 .result__video {
@@ -209,7 +209,7 @@ fieldset {
 }
 
 .search-form__textfield {
-  min-width: 225px; 
+  min-width: 225px;
   border: none;
   border-top: 1px solid #fff;
   border-bottom: 1px solid #fff;
@@ -232,11 +232,12 @@ fieldset {
 
 .search-form__label:has(:focus-visible) {
   outline: 1px solid #fff;
-  outline-offset: 1px; 
+  outline-offset: 1px;
 }
+
 .search-form__pseudo-checkbox {
   width: 19px;
-  height: 19px; 
+  height: 19px;
   border: 1px solid #fff;
   padding: 1px;
 }
@@ -250,7 +251,7 @@ fieldset {
   opacity: 0;
 }
 
-.search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
+.search-form__checkbox:checked+.search-form__pseudo-checkbox::after {
   opacity: 1;
 }
 
@@ -268,7 +269,7 @@ fieldset {
   cursor: pointer;
 }
 
-.more-button{
+.more-button {
   width: 100%;
   min-height: 34px;
 }
@@ -278,7 +279,7 @@ fieldset {
 }
 
 .button:active {
-  background-color: #545050; 
+  background-color: #545050;
 }
 
 .button:focus {
@@ -287,7 +288,7 @@ fieldset {
 
 .button:focus-visible {
   outline: 1px solid #fff;
-  outline-offset: 1px; 
+  outline-offset: 1px;
 }
 
 
