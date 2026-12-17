@@ -45,6 +45,11 @@ fieldset {
   padding: 0;
 }
 
+ul,
+ol {
+  list-style: none;
+}
+
 .title {
   font-family: 'Oswald', sans-serif;
   font-weight: 700;
@@ -156,6 +161,8 @@ fieldset {
 .content__video-card-description-container {
   overflow: hidden;
   flex-grow: 1;
+  min-width: 0;
+  max-width: 196px;
 }
 
 .search-form {
@@ -174,7 +181,7 @@ fieldset {
 .search-form__submit-button {
   align-self: flex-end;
   width: 194px;
-  height: 34px;
+  min-height: 34px;
 }
 
 .search-form__fieldset {
@@ -289,12 +296,6 @@ fieldset {
 .button:focus-visible {
   outline: 1px solid #fff;
   outline-offset: 1px;
-}
-
-
-ul,
-ol {
-  list-style: none;
 }
 
 /* Кастомный скроллбар */
